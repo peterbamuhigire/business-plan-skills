@@ -37,6 +37,4 @@ invariants:
     phrase: "Book extractions, book summaries and raw source text must never be stored in this repository."
   - id: not-assessed
     phrase: "Missing source, model, spreadsheet, render, reviewer, or stakeholder evidence is `NOT ASSESSED`, never a pass."
-plugin_exclusions:
-  - path: "country-context/*"
-    reason: "jurisdiction context files loaded by path from plan skills (AGENTS.md: 'When a country-context/{country-name}/SKILL.md file exists ... use it'); they are not standalone plugin skills and the generator scans skills/ only"
+plugin_exclusions: []
