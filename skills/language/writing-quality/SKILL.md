@@ -8,6 +8,8 @@ metadata:
 
 # Writing Quality
 
+For document work, select [editorial specialists](references/editorial-specialists.md) according to the audience, format and publication stage.
+
 ## Overview
 
 Use this skill as the language-quality layer for the suite. It sharpens clarity, structure, persuasiveness, and narrative force across business-plan and proposal writing without changing the underlying commercial logic.

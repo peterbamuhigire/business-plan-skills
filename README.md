@@ -4,6 +4,10 @@ Business Plan Skills is a set of 137 skills that help Claude Code or Codex write
 
 It is for founders, consultants, boards, lenders and investors, mainly in East and Central Africa. Use it when a plan must keep assumptions apart from evidence, tie its narrative to its model, and claim no more than the evidence reviewed.
 
+Use the [strategy specialist guide](skills/meta-strategy/business-plan-orchestrator/references/strategy-specialists.md) to select contributors by decision and agree the evidence each should return.
+
+For document work, select [editorial specialists](skills/language/writing-quality/references/editorial-specialists.md) according to the audience, format and publication stage.
+
 ## At a glance
 
 - **137 active skills** in 16 categories: 134 under `skills/` and 3 country-context skills for Uganda (the default), Kenya and Tanzania.

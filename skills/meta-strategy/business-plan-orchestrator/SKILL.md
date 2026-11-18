@@ -12,6 +12,8 @@ metadata:
 
 <!-- dual-compat-start -->
 
+Use the [strategy specialist guide](references/strategy-specialists.md) to select contributors by decision and agree the evidence each should return.
+
 ## Use When
 
 - Governing a full bank, DFI, investor, grant, owner-board, feasibility, or strategic-partner business-plan engagement.
