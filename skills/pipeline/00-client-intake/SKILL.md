@@ -10,6 +10,10 @@ metadata:
 
 # Client Intake  Two-Phase Kickstart
 
+For a business plan, record three outputs from the start. Confirm the written plan audience, presentation decision and editable workbook drivers. Carry the Business Plan (DOCX or PDF), Presentation (PPTX) and Financial Model (XLSX) through every revision without asking whether to include them.
+
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs. Confirm title, byline, authorised contact details, cover rights and the page format. Record the rendered first-page check before release.
+
 ## Use When
 
 - Use at the start of every new business-plan, proposal, feasibility, or funding engagement.

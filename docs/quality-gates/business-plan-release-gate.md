@@ -1,5 +1,9 @@
 # Business-plan release gate
 
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs.
+
+Use `cover.prompt` for UTF-8 TXT or Markdown and `cover.artwork` for a PNG, JPEG or PDF source. Set `cover.first_page_reviewed` to true only after inspecting the plan with its cover. File signatures and embedded Word media are structural checks. They cannot establish page order, correct lettering, rights or visual quality. Check each actual export and retain design review evidence.
+
 This is the final blocker-first gate for a complete business-plan engagement. It complements, and never replaces, the specialist research, finance, regulatory, workbook, design, security, document, and professional-review gates.
 
 ## Decisions
@@ -12,6 +16,8 @@ This is the final blocker-first gate for a complete business-plan engagement. It
 There is no score-based override. One knockout keeps the package blocked.
 
 ## Automatic blockers
+
+- Missing written Business Plan (DOCX or PDF), editable Presentation (PPTX) or editable multi-sheet Financial Model (XLSX). All three must match the selected case. A reading copy of a presentation or a financial annex cannot replace its native file.
 
 - Decision, audience, jurisdiction, version, or release owner is missing.
 - A load-bearing claim is unsupported, incorrectly cited, stale beyond its required review date, or materially contradicted without disposition.

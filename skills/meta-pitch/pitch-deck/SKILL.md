@@ -257,6 +257,21 @@ Minimum preparation standard before any live pitch:
 
 ---
 
+## Open a financing conversation
+
+Assume a first meeting. A financier who has never seen the written plan must be able to identify the venture, its location, what it sells, the paying customer, the proposed amount and purpose of finance from slide one. State the project stage honestly. Keep the business name, plain description and funding line editable. Use the approved cover photograph in a landscape composition with deliberate space for type. Preserve the focal subject. Avoid stretched images, a miniature portrait book or the same title printed twice. Caption a concept image if a reader could mistake it for existing operations.
+
+Present the customer’s buying decision, why they would choose the offer, repeat demand or its test, contribution per unit, execution capacity, owner contribution, use of funds, repayment source, downside and protection. Show the evidence still required. Use speaker notes for the spoken opening, material assumptions, objections and references. The last slide asks the financier for one specific response and gives an authorised contact. Hand over the printed plan and editable model for diligence. Rehearse without the handouts first. Check that the request, period, cash definition and conditional terms match the handouts. Review the rendered slide and notes separately.
+
+## Rehearse the decision
+
+1. Storyboard the pitch as claims. Read only the headlines. A listener should be able to retell who buys first, what they do today, why they would switch, how the business gets paid, the strongest counterargument and the decision needed now. Use a concrete customer journey or a demonstration. Mark an illustration clearly. Never manufacture a customer, testimonial, credential or sale.
+2. Replace an abstract market share with a reachable first group. Show the arithmetic from invitations or outlets through paid use, repeats, returns and cash collected over a stated period. Separate observed results, untested targets and missing evidence. Show who can deliver, the role still unfilled and the proof needed before commitment.
+3. Put the hardest objection where it changes the decision. For credit, show the first cash low, repayment after grace and what breaks if the proposed expansion never happens. Trace each figure to a dated workbook case and cell in notes. Make the spoken answer concise. Leave detailed schedules accessible for questions.
+4. Close with one proportionate request, its cost limit, who acts next, the evidence to bring back and the stop condition. Separate permission for a paid trial from a later financing request. Rehearse with an unfamiliar reader, record the decision they inferred and revise any misunderstood slide. Record an unavailable listener as NOT_ASSESSED.
+
+Acknowledge books actually read in a preparation note. Distinguish methods from local evidence and permission to reproduce examples. Method pointers by supplied PDF page include Evan Baehr and Evan Loomis, *Get Backed*, 53–60, 104–134, 140, 227–238 and 358, and Ronal Shah, *Raising Capital*, 8–16, 20–24 and 26–28. Adapt the narrative to the audience. A fixed slide count, a fictional founder story or an equity valuation adds no evidence to a credit case.
+
 ## Consistency Check Before Submission
 
 This is the post-draft check. The pre-draft gate  the Source-of-Truth

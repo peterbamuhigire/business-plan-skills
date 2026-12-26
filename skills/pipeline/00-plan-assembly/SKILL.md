@@ -10,6 +10,8 @@ metadata:
 
 # Plan Assembly and Submission Skill
 
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs. Confirm title, byline, authorised contact details, cover rights and the page format. Record the rendered first-page check before release.
+
 ## Use When
 
 - Use after the core sections and the main meta checks are complete.
@@ -35,7 +37,7 @@ metadata:
 
 1. Confirm the plan has passed the required prerequisite skills.
 2. Identify the primary recipient and submission context.
-3. Assemble the document in the correct order for that audience.
+3. Assemble the written plan (DOCX and PDF by default), an editable PPTX from `pitch-deck` and the live XLSX from `10-financial-projections`. Use one model version and base case.
 4. Generate the covering letter, attachment checklist, and final TOC.
 5. Apply `premium-commercial-writing` to the final client-facing package, especially the cover letter, executive summary, funding ask, and decision summaries.
 6. Reconcile the final package against the funding ask, appendices, and page references.
@@ -57,7 +59,7 @@ metadata:
 
 ## Outputs
 
-- Submission-ready package structure
+- Business Plan, Presentation and Financial Model, each opened, reviewed and linked in the handover
 - Covering letter
 - Attachment checklist
 - Final TOC and packaging order
@@ -80,9 +82,7 @@ Invoke AFTER:
 - `meta-due-diligence` Mode C has been run
 - `meta-valuation` has been run where the plan includes equity, convertible, SAFE, acquisition, strategic-partner, or blended-finance logic
 
-After plan assembly, also prepare:
-- deck using `meta-presentation-design`
-- live pitch preparation using `meta-pitch-preparation`
+During assembly, use `meta-presentation-design` for the required deck and `meta-pitch-preparation` for a live pitch. Reconcile every displayed figure to the delivered workbook. A plan-only folder is incomplete.
 
 ## Step 1: Identify the Funder Type
 

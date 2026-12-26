@@ -12,6 +12,12 @@ metadata:
 
 When local operating conditions affect cash, margin, launch timing, or delivery cost, load `skills/meta-strategy/meta-operational-readiness-due-diligence/SKILL.md`. Carry its banking, tax, payroll, FX, compliance, logistics, and licensing dependencies into assumptions, sensitivities, and downside cases; current statutory values remain Chwezi/source-register controlled.
 
+## Financial Model for a business plan
+
+For every business plan, supply a working multi-sheet XLSX with an input guide, editable assumptions, scenario selector, dashboard, linked supporting schedules and integrated statements. Include a balance sheet for this route. Link every calculable table to its drivers. Keep the original case available. Distinguish money, units, percentages and dates. Show the funding gap, debt service, break-even and the lowest available cash. Separate equipment reserves from expenses and income from collections.
+
+On a copy, change owner cash, borrowing, repayment terms, price, volume and a material cost. Verify the expected effects on funding, instalments, margins, statements and charts. Test zero borrowing and a downside. Recalculate and check assets against liabilities plus equity, closing debt, sources and uses, and the cash bridge. Record the results and compare the restored case with both the Business Plan and Presentation. A static table or workbook with unexplained errors cannot fulfil this role.
+
 ## Use When
 
 - Use when building or reviewing the core financial model for a plan or proposal.
@@ -255,6 +261,22 @@ When projections don't work, adjust the **Six Revenue Dials**: average order val
 - **Agent deferred revenue and credit reserves**: Use `saas-agent-deferred-revenue-and-credit-reserves/SKILL.md` for prepaid agent task credits (deferred revenue + breakage), SLA-credit accrued liability (sized off trailing credits issued ÷ trailing agent revenue), refund-reserve methodology, true-up cadence, and balance-sheet presentation. Auditors and DD teams quote these reserves.
 - **Agent SLA COGS treatment**: Use `saas-agent-sla-cogs-treatment/SKILL.md` to classify SLA-related cost lines correctly — which are COGS (HITL for SLA defence, retraining amortisation, SLA-monitoring infra, SLA-relevant evals), which are contra-revenue (SLA credits issued, outcome refunds), which are S&M (CS for SLA management), which are G&A (legal defending SLA disputes). Getting this wrong overstates revenue and understates COGS.
 - **Agent SLA economics in projection**: Use `saas-agent-sla-economics-in-projection/SKILL.md` to integrate SLA performance into the 3yr / 5yr plan as a driver (SLA breach feeds revenue / risk / churn / funding need), not a footnote. SLA-tier mix evolution, cost-of-quality assumption, churn-correlation modelling. See `saas-agent-sla-economics-in-projection/references/africa-agent-sla-context.md` for Africa-specific FX / mobile-money / sovereign-AI / DFI overlay.
+
+## Give the workbook a useful first screen
+
+Open on a legible Overview sheet. Identify the venture, product, version date, scenario, currency, units, author and intended decision. Match the written cover’s type and palette. Place a proportionate cover or photograph beside the figures if available. Keep the core numbers as live cells. A reader should be able to find owner funds, proposed credit, debt coverage and the liquidity warning in one screen, then reach the inputs, dashboard, stress cases and checks without hunting through tabs.
+
+Distinguish editable assumptions from calculated results with labels as well as colour. Explain the sign of the cash movement, period of each measure and whether the debt payment includes principal. Keep printing, navigation and calculation usable without a network. Reopen a copy, change loan size and sales, verify the cover, schedules and warnings follow, then restore the issued case. Inspect the first printed sheet for clipping and the saved active tab on opening. Point out that printed plans and presentations need a new export after a model change.
+
+## Challenge a forecast before using it
+
+- Tie one real unit to capacity, paid volume, gross bill, indirect tax, contribution, collections and cash available for debt. Name the term for each customer and supplier group, including immediate settlement. Reconcile opening claims plus billings less receipts and authorised adjustments to closing claims. Change timing once. A later receipt alone must leave income unchanged and affect cash and debtors by equal, opposite amounts.
+- Show the first month and amount of minimum unrestricted cash including opening, the protected amount, the actual shortfall and the first full repayment. For one unrestricted cash injection satisfying overlapping tests, take the largest simultaneous requirement across periods. Keep legally separate pools and cumulative spending distinct. Bridge earnings to money available to withdraw in ordinary words.
+- Test the specific promise on which repayment depends. Hold a delayed expansion at launch volume and remove only avoidable step costs, or test the price customers actually accepted. Do not silently add seats, turns, headcount or margin to rescue a weak case. Expose the decision that changes.
+- Cross-check instalments by discounting their dated cash flows, including a zero-rate case. Verify a replacement allowance against a dated quote, available earmark, timing and supported yield. Keep transfers separate from expenses and supplier payments. If quotes are missing, report the policy as unproven.
+- Freeze the dated base, distinguish model revisions from input scenarios, then rerun the same cases after changing logic. Save, reopen, edit and recalculate the delivered workbook. Record an independently derived expectation and the observed effect downstream. Refresh all dependent plan and deck numbers or mark the old snapshots stale.
+
+Method references by supplied PDF page are Tom Y. Sawyer, *Financial Modeling for Business Owners and Entrepreneurs*, 91–99, 120, 230–242 and 259, Neil Hogg, *Business Forecasting Using Financial Models*, 113–115, 169–175 and 225, and the IBP Research and Editorial Staff, *Business and Financial Planning Tables Desk Book*, 25, 35–38 and 88–89. Derive the arithmetic afresh. Historical examples do not establish local terms, current tax law or accounting policy.
 
 ## July 2026 Portable Contract
 

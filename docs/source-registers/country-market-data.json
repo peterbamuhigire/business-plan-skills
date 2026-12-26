@@ -1,7 +1,7 @@
 {
   "standard": "Evidence register v1",
   "register_owner": "Business Plan Skills maintainers",
-  "checked_on": "2026-10-31",
+  "checked_on": "2026-12-26",
   "entries": [
     {
       "id": "UG-UBOS-STATISTICAL-PUBLICATIONS",
@@ -11,17 +11,15 @@
       "source_type": "official-statistics",
       "url": "https://www.ubos.org/publications/statistical/",
       "claim_families": [
-        "population",
-        "national accounts",
-        "prices",
-        "labour",
-        "sector output"
+        "publication discovery",
+        "GDP rebasing",
+        "producer prices"
       ],
-      "checked_on": "2026-07-13",
-      "recheck_due": "2026-10-13",
-      "status": "stale",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
+      "status": "verified-with-caveat",
       "owner": "country-context maintainer",
-      "note": "Use the latest dated release relevant to the claim; the portal is not itself evidence for a figure. Retrieval attempt 2026-10-31 failed: certificate chain could not be verified (unable to verify the first certificate). Not renewed; claim support is NOT_ASSESSED and the row stays stale."
+      "note": "All Publications lists the 2023/24 GDP rebasing release on 15 December and October PPI-MU on 17 December. Retrieve the actual period table before quoting a value. No district demand inference. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "KE-KNBS-STATISTICAL-ABSTRACT",
@@ -29,19 +27,18 @@
       "publisher": "Kenya National Bureau of Statistics",
       "title": "2025 Statistical Abstract",
       "source_type": "official-statistics",
-      "url": "https://www.knbs.or.ke/reports/2025-statistical-abstract/",
+      "url": "https://repository.knbs.or.ke/entities/publication/f1e0ae56-cfb6-427b-b187-5a465daeb323",
       "claim_families": [
-        "population",
         "national accounts",
-        "prices",
         "labour",
-        "sector output"
+        "energy",
+        "manufacturing"
       ],
-      "checked_on": "2026-07-13",
-      "recheck_due": "2026-10-13",
-      "status": "stale",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
+      "status": "verified-with-caveat",
       "owner": "country-context maintainer",
-      "note": "Select the chapter and table whose period and definition match the plan claim. Retrieval attempt 2026-10-31 failed: certificate chain could not be verified (unable to verify the first certificate). Not renewed; claim support is NOT_ASSESSED and the row stays stale."
+      "note": "The KNBS repository record and edition introduction describe annual multi-year coverage. The original reports link had a local certificate failure. Use the official repository and verify the chapter, year and units for each number. No claim that this is the newest edition. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "TZ-NBS-STATISTICAL-ABSTRACT",
@@ -118,20 +115,18 @@
       "id": "UG-UNBS-STANDARDS",
       "jurisdiction": "Uganda",
       "publisher": "Uganda National Bureau of Standards",
-      "title": "Standards and certification portal",
+      "title": "Uganda Standards Catalogue at 31 December 2023",
       "source_type": "competent-authority",
-      "url": "https://www.unbs.go.ug/content.php?pg=content&src=information-resource-center",
+      "url": "https://unbs.go.ug/attachments/menus/27/Uganda%20Standards%20Catalogue%20as%20of%2031%20December%202023-FINAL.pdf",
       "claim_families": [
-        "product standards",
-        "quality marks",
-        "testing",
-        "metrology"
+        "yoghurt standard identification",
+        "fermented milk scope"
       ],
-      "checked_on": "2026-07-13",
-      "recheck_due": "2026-10-13",
-      "status": "stale",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
+      "status": "verified-with-caveat",
       "owner": "regulatory gate owner",
-      "note": "Identify the product-specific compulsory standard and current conformity route. Retrieval attempt 2026-10-31 failed: HTTP 403 Forbidden. Not renewed; claim support is NOT_ASSESSED and the row stays stale."
+      "note": "Catalogue items 34 and 517 put yoghurt under US EAS 33:2019 and exclude it from the general cultured milk specification. Historical scope only. The newer listing https://webstore.unbs.go.ug/store.php?src=5878 refers to a legal notice for the change to US EAS 33:2025. The live portal returned 403 on direct retrieval. Effective edition, compulsion and certification remain NOT_ASSESSED pending written confirmation. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "UG-UCC-LICENSING",
@@ -154,20 +149,17 @@
       "id": "UG-BOU-SUPERVISION",
       "jurisdiction": "Uganda",
       "publisher": "Bank of Uganda",
-      "title": "Financial-sector supervision portal",
+      "title": "Bank of Uganda Annual Supervision Report 2025",
       "source_type": "competent-authority",
-      "url": "https://bou.or.ug/supervision",
+      "url": "https://www.bou.or.ug/uploads/Annual_Supervision_Report_2025_161cc9b814.pdf",
       "claim_families": [
-        "financial licensing",
-        "payments",
-        "credit institutions",
-        "foreign exchange"
+        "historical financial supervision"
       ],
-      "checked_on": "2026-09-24",
-      "recheck_due": "2026-10-24",
-      "status": "stale",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
+      "status": "verified-with-caveat",
       "owner": "finance gate owner",
-      "note": "Regulatory perimeter and licensing status require competent legal and regulatory review. Retrieval attempt 2026-10-31 failed: the page returned a heading and a help-desk link but no body text, so no supervision content could be read. Not renewed; claim support is NOT_ASSESSED and the row stays stale."
+      "note": "PDF page 5 describes prudential surveillance and liquidity oversight for the reporting period. The former portal provided no usable body text. The report does not confirm a particular institution’s current licence, lending terms, risk classification or regulatory perimeter. Require the live register and applicable rules. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "GLOBAL-WORLD-BANK-DATA",
@@ -232,15 +224,15 @@
       "source_type": "originating-data-publisher",
       "url": "https://datareportal.com/reports/digital-2026-uganda",
       "claim_families": [
-        "internet users",
-        "social media ad reach",
-        "cellular connections"
+        "late-2025 internet use",
+        "social media identities",
+        "mobile connections"
       ],
-      "checked_on": "2026-09-24",
-      "recheck_due": "2026-11-30",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
       "status": "verified-with-caveat",
       "owner": "marketing-plan maintainer",
-      "note": "Kaizen currentness register MK-02. Meta ad reach was measured while Facebook was blocked in Uganda; use it as a floor, never as the social-media population. Ad reach is not users. Replace when Digital 2027 is published."
+      "note": "Digital overview and Facebook sections distinguish 40.9m cellular connections, 11.4m internet users and 2.40m social identities. The data are late 2025 despite the edition name. Do not count connections or audience estimates as unique paying customers. No local conversion assumption. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "KE-DPA-2019-S37-AND-GENERAL-REGS-2021",
@@ -298,19 +290,17 @@
       "id": "TZ-ONLINE-CONTENT-REGULATIONS-2020-2022",
       "jurisdiction": "Tanzania",
       "publisher": "Tanzania Communications Regulatory Authority",
-      "title": "Electronic and Postal Communications (Online Content) Regulations 2020, amended 2022 (GN 136)",
+      "title": "Electronic and Postal Communications (Online Content) Regulations, amendment GN 57 of 2025",
       "source_type": "primary-legislation",
-      "url": "https://www.tcra-ccc.go.tz/uploads/documents/en-1637908806-The%20Electronic%20and%20Postal%20Communications%20(Online%20Content)%20Regulations,%202020.pdf",
+      "url": "https://www.tcra.go.tz/tcra-tovuti/2025/mamlaka-website/documents/regulations/en_1738833320_Online_Content_Amendment_Regulations_2025_GN_No_57_of_28_January_2025_fad57339dc.pdf",
       "claim_families": [
-        "online media licence",
-        "blogger definition",
-        "user accountability"
+        "online media application procedure, 2025 amendment only"
       ],
-      "checked_on": "2026-09-25",
-      "recheck_due": "2026-12-25",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
       "status": "verified-with-caveat",
       "owner": "marketing-plan maintainer",
-      "note": "Kaizen register TZ-01. No sponsored-content disclosure clause. 2025 amendment (GN 57) reported only by a secondary source; whether influencers need a licence is unconfirmed."
+      "note": "GN 57, first page, amends regulations 2, 3 and 6 of the 2020 instrument. The replacement 6(1) refers to the licensing portal. The previous consolidated link could not be read. Influencer scope, advertising disclosure, exceptions, fees and current consolidated obligations remain NOT_ASSESSED. Obtain a legal review before reliance. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "TZ-FAIR-COMPETITION-ACT-2003",
@@ -350,17 +340,17 @@
       "id": "KE-MOBILE-SPEED-SECONDARY-2025",
       "jurisdiction": "Kenya",
       "publisher": "StatRanker (secondary; Ookla page inaccessible)",
-      "title": "Kenya mobile median download snapshots, about October 2025",
+      "title": "Kenya median mobile download, October 2025 snapshot",
       "source_type": "secondary-aggregator",
       "url": "https://statranker.org/digital-innovation/top-100-countries-by-mobile-internet-download-speed-median-2025/",
       "claim_families": [
-        "mobile median download speed"
+        "historical mobile median download speed"
       ],
-      "checked_on": "2026-09-25",
-      "recheck_due": "2026-12-25",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
       "status": "verified-with-caveat",
       "owner": "marketing-plan maintainer",
-      "note": "Kaizen register NET-04. Roughly 45-50 Mbps median mobile in 2025 snapshots (secondary); the 28 ms latency baseline has no source and is dropped. Tanzania and Rwanda: no source found."
+      "note": "StatRanker table row 77 gives Kenya 50.63 Mbps in the October 2025 snapshot. This replaces the rough 45–50 range for this table only. Secondary source. No claim about latency, local reliability, current speeds or other countries. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     },
     {
       "id": "KE-PEW-WHATSAPP-2024",
@@ -419,15 +409,15 @@
       "source_type": "competent-authority",
       "url": "https://bou.or.ug/uploads/MPS_October_2026_cdc1de720f.pdf",
       "claim_families": [
-        "Central Bank Rate",
-        "headline inflation",
-        "inflation outlook"
+        "historical policy decisions",
+        "September 2026 inflation",
+        "October 2026 outlook"
       ],
-      "checked_on": "2026-10-31",
-      "recheck_due": "2026-11-30",
-      "status": "verified-current",
+      "checked_on": "2026-12-26",
+      "recheck_due": "2027-01-25",
+      "status": "verified-with-caveat",
       "owner": "finance gate owner",
-      "note": "Read from the PDF on 2026-10-31: at a special meeting on 14 October 2026 the Monetary Policy Committee raised the Central Bank Rate by 225 basis points from 9.75 percent to 12.0 percent; headline inflation was 4.6 percent in September 2026 (4.1 percent in August) and core inflation 3.7 percent; the committee projects headline inflation of 7.0-7.5 percent over the next 12 months and cites exchange-rate depreciation pressure. The statement gives no exchange-rate level on the pages read. Time-sensitive: a later Monetary Policy Committee decision supersedes it, so recheck before any release. Claim-level review 2026-10-31 (kaizen pass 2, run for Peter Bamuhigire; no human reviewer)."
+      "note": "October statement PDF pp. 1–3 gives the 14 October increase from 9.75% to 12%, September headline inflation of 4.6% and a 7.0–7.5% outlook at that date. The 9 November statement pp. 1 and 3 held 12% (https://bou.or.ug/uploads/MPS_November_2026_e6a59d9364.pdf). Neither establishes a current commercial borrowing rate. Obtain the latest decision and a dated offer before release. Scope-limited source check on 26 December 2026 by Codex. No independent sign-off."
     }
   ]
 }

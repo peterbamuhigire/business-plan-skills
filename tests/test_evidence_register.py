@@ -41,10 +41,15 @@ class EvidenceRegisterTests(unittest.TestCase):
 
     def test_markdown_table_that_contradicts_the_json_fails(self):
         text = MODULE.DEFAULT_MARKDOWN.read_text(encoding="utf-8")
-        self.assertIn("| stale |", text)
+        # A valid register can have no stale entries. Corrupt an actual status.
+        first = json.loads(MODULE.DEFAULT_REGISTER.read_text(encoding="utf-8"))["entries"][0]
+        status = first["status"]
+        other = "stale" if status == "verified-current" else "verified-current"
+        original = f"| {status} |"
+        self.assertIn(original, text)
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "register.md"
-            path.write_text(text.replace("| stale |", "| verified-current |", 1), encoding="utf-8")
+            path.write_text(text.replace(original, f"| {other} |", 1), encoding="utf-8")
             errors = MODULE.check_markdown(MODULE.DEFAULT_REGISTER, path)
         self.assertTrue(any("differs" in error for error in errors), errors)
 

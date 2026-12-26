@@ -41,3 +41,21 @@ Every applicable handoff records:
 ## Rejection and recovery
 
 The receiver rejects a handoff when inputs are version-ambiguous, evidence paths are missing, the decision is unclear, or the requested conclusion exceeds the engine's authority. The sender corrects the envelope, invalidates dependent outputs where needed, and resubmits. Handoff history is append-only in the audit log.
+
+## Three business plan deliverables
+
+For every complete business plan, populate the release bundle with actual paths relative to the bundle file. Use this structure.
+
+```json
+{
+  "deliverables": {
+    "business_plan": "final/Business-Plan.docx",
+    "presentation": "final/Presentation.pptx",
+    "financial_model": "final/Financial-Model.xlsx"
+  }
+}
+```
+
+The written plan can also be a PDF. Supply Word and PDF by default. The PPTX and multi-sheet XLSX stay editable. Set finance, document, design and spreadsheet handoffs to applicable. List the same XLSX in `handoffs.spreadsheet.input_versions`, provide the reconciliation report and contract, and keep input-change, recalculation, render and cross-file checks as evidence.
+
+Run `python -X utf8 tools/release-gate/validate_release_bundle.py release-bundle.json --check-deliverables` to check the files even for an internal draft. A blocked record may document unfinished work without that option. Every release checks the files automatically. Structural validation cannot assess the argument, certify calculations or grant submission authority.

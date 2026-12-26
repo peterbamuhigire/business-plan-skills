@@ -178,7 +178,7 @@ Uganda is the **default country** for this skills suite. All core skills (01–1
 | Element | Detail |
 |---------|--------|
 | Central bank | Bank of Uganda (BoU)  bou.or.ug |
-| Policy rate (CBR) | 12.0% from 14 October 2026, raised from 9.75% (Bank of Uganda Monetary Policy Statement, October 2026; register `UG-BOU-MPS-OCT-2026`, recheck by 30 November 2026); 9.75–10.5% was the 2025 range |
+| Policy rate (CBR) | 12.0% on 14 October and [9 November 2026](https://bou.or.ug/uploads/MPS_November_2026_e6a59d9364.pdf) (register `UG-BOU-MPS-OCT-2026`). Check the latest decision and obtain a written commercial offer before use |
 | Commercial lending rate | 18–25% UGX (typical SME); USD loans 10–14% |
 | Major commercial banks | Stanbic Uganda, Equity Bank, DFCU, Centenary Bank, Absa Uganda, KCB Uganda, Co-operative Bank, Standard Chartered |
 | Development finance | Uganda Development Bank (UDB)  udb.co.ug; concessional rates 12–15%; up to UGX 10B |

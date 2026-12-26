@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import xml.etree.ElementTree as ET
+import zipfile
 from runpy import run_path
 import sys
 from pathlib import Path
@@ -107,7 +109,109 @@ def _check_workbook_reconciliation(bundle_path: Path, handoff: dict,
             errors.append(f"{label}: reconciliation report does not match recomputed check results")
 
 
-def validate(bundle_path: Path) -> list[str]:
+def _check_plan_files(bundle: Path, data: dict, errors: list[str]) -> None:
+    """Check the physical package. Rendering and accounting review remain separate."""
+    outputs = data.get("deliverables")
+    if not isinstance(outputs, dict):
+        errors.append("deliverables must name business_plan, presentation and financial_model")
+        return
+    handoffs = data.get("handoffs")
+    handoffs = handoffs if isinstance(handoffs, dict) else {}
+    cover = data.get("cover")
+    if not isinstance(cover, dict):
+        errors.append("cover requires the saved prompt, source artwork and first-page review")
+    else:
+        if cover.get("first_page_reviewed") is not True:
+            errors.append("cover.first_page_reviewed requires inspection of the rendered plan")
+        for field in ("prompt", "artwork"):
+            ref = cover.get(field)
+            if not _text(ref):
+                errors.append(f"cover.{field} is required")
+                continue
+            try:
+                source = _resolve(bundle, ref)
+                if not source.is_file() or not source.stat().st_size:
+                    raise ValueError("missing or empty file")
+                if field == "prompt":
+                    if source.suffix.lower() not in {".txt", ".md"} or not source.read_text(
+                        encoding="utf-8-sig"
+                    ).strip():
+                        raise ValueError("expected a non-empty UTF-8 text or Markdown prompt")
+                else:
+                    with source.open("rb") as stream:
+                        header = stream.read(12)
+                    kinds = {".png": b"\x89PNG\r\n\x1a\n", ".pdf": b"%PDF-",
+                             ".jpg": b"\xff\xd8\xff", ".jpeg": b"\xff\xd8\xff"}
+                    signature = kinds.get(source.suffix.lower())
+                    if not signature or not header.startswith(signature):
+                        raise ValueError("expected PNG, JPEG or PDF cover artwork")
+                    plan_ref = outputs.get("business_plan")
+                    if _text(plan_ref) and source.resolve() == _resolve(bundle, plan_ref).resolve():
+                        raise ValueError("keep the source artwork separate from the plan")
+            except (OSError, ValueError, RuntimeError) as exc:
+                errors.append(f"cover.{field} cannot be read: {exc}")
+    for role in ("document", "design", "spreadsheet", "finance"):
+        entry = handoffs.get(role)
+        if not isinstance(entry, dict) or entry.get("applicable") is not True:
+            errors.append(f"business plan requires the {role} handoff")
+    for key, suffixes in (("business_plan", (".docx", ".pdf")), ("presentation", (".pptx",)),
+                          ("financial_model", (".xlsx",))):
+        ref = outputs.get(key)
+        if not _text(ref) or Path(ref).suffix.lower() not in suffixes:
+            errors.append(f"deliverables.{key} requires {' or '.join(suffixes)}")
+            continue
+        try:
+            path = _resolve(bundle, ref)
+            if not path.is_file() or not path.stat().st_size:
+                errors.append(f"deliverables.{key} missing or empty: {ref}")
+                continue
+            if path.suffix.lower() == ".pdf":
+                with path.open("rb") as stream:
+                    if stream.read(5) != b"%PDF-":
+                        raise ValueError("missing PDF header")
+                    stream.seek(max(0, path.stat().st_size - 1024))
+                    if b"%%EOF" not in stream.read():
+                        raise ValueError("incomplete PDF")
+                continue
+            with zipfile.ZipFile(path) as package:
+                def has_text(part: str) -> bool:
+                    tree = ET.fromstring(package.read(part))
+                    return any((t.text or "").strip() for t in tree.iterfind(".//{*}t"))
+
+                if key == "business_plan":
+                    doc = ET.fromstring(package.read("word/document.xml"))
+                    if not any(doc.find(".//{*}" + tag) is not None for tag in ("drawing", "pict")):
+                        raise ValueError("expected an embedded cover in the written plan")
+                    if not any(name.startswith("word/media/") for name in package.namelist()):
+                        raise ValueError("missing embedded cover media")
+                    if not has_text("word/document.xml"):
+                        raise ValueError("empty Word document")
+                elif key == "presentation":
+                    tree = ET.fromstring(package.read("ppt/presentation.xml"))
+                    slides = [s for s in package.namelist() if s.startswith("ppt/slides/slide")
+                              and s.endswith(".xml")]
+                    if tree.find(".//{*}sldId") is None or not any(map(has_text, slides)):
+                        raise ValueError("no populated PowerPoint slides")
+                else:
+                    book = ET.fromstring(package.read("xl/workbook.xml"))
+                    sheets = [s for s in package.namelist() if s.startswith("xl/worksheets/")
+                              and s.endswith(".xml")]
+                    if len(book.findall(".//{*}sheet")) < 2 or len(sheets) < 2:
+                        raise ValueError("expected a multi-sheet model")
+                    if not any((node.text or "").strip() for s in sheets
+                               for node in ET.fromstring(package.read(s)).iterfind(".//{*}f")):
+                        raise ValueError("no workbook formulas")
+                    sheet = handoffs.get("spreadsheet")
+                    refs = sheet.get("input_versions") if isinstance(sheet, dict) else None
+                    if not isinstance(refs, list) or not any(
+                        _text(item) and _resolve(bundle, item).resolve() == path.resolve() for item in refs
+                    ):
+                        errors.append("deliverables.financial_model must match the spreadsheet handoff")
+        except (OSError, KeyError, ValueError, RuntimeError, zipfile.BadZipFile, ET.ParseError) as exc:
+            errors.append(f"deliverables.{key} cannot be read: {exc}")
+
+
+def validate(bundle_path: Path, *, check_deliverables: bool = False) -> list[str]:
     errors: list[str] = []
     try:
         data = json.loads(bundle_path.read_text(encoding="utf-8"))
@@ -208,6 +312,8 @@ def validate(bundle_path: Path) -> list[str]:
     blocked |= any(not finalisation.get(name) for name in ("reviewer_notes", "audit_log", "release_checklist"))
     blocked |= bool(authority.get("required") and authority.get("state") != "pass")
     declared = data.get("release_state")
+    if declared == "release" or check_deliverables:
+        _check_plan_files(bundle_path, data, errors)
     if declared not in ("release", "blocked"):
         errors.append("release_state must be release or blocked")
     if blocked and declared != "blocked":
@@ -232,8 +338,10 @@ def validate(bundle_path: Path) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path)
+    parser.add_argument("--check-deliverables", action="store_true",
+                        help="Require the three files even for a blocked internal edition")
     args = parser.parse_args()
-    failures = validate(args.bundle.resolve())
+    failures = validate(args.bundle.resolve(), check_deliverables=args.check_deliverables)
     if failures:
         print("\n".join(f"FAIL: {failure}" for failure in failures))
         return 1

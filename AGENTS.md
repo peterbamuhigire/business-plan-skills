@@ -88,6 +88,14 @@ These sections were moved verbatim to `docs/agents-reference.md`. Open the one t
 - Canonical Authoring Standard (`docs/agents-reference.md#canonical-authoring-standard`)
 - Plan Content Doctrine (`docs/agents-reference.md#plan-content-doctrine`)
 
+## Business plan deliverables
+
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs.
+
+Every new or revised business plan includes three deliverables, even when the request simply says “write a business plan”. Produce the **Business Plan** (editable DOCX and a PDF reading copy by default), **Presentation** (editable PPTX) and **Financial Model** (one editable, formula-driven, multi-sheet XLSX). A request for Word or PDF sets the plan format. Keep the other two outputs. Scale the depth to the audience, including short and internal plans. A task expressly confined to one component, review or question stays within that scope.
+
+Use one dated model and scenario. Refresh the plan and slides together after changes. List all three files on handover. Missing files mean an incomplete package. Keep external release subject to the existing evidence and human approval requirements.
+
 ## Default Baseline
 
 Kaizen is mandatory across the engine. Load `skills/meta-strategy/kaizen-improvement-system/SKILL.md` for engine or product audits and book-driven improvement. Publish audits with a hard maximum of 65/100; every remediation plan targets 95/100 and must name evidence, owners, experiments, and re-audit dates. Route current external claims to the Digital Research Engine and finance doctrine to Chwezi.

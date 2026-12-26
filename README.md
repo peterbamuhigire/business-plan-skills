@@ -1,5 +1,11 @@
 # Business Plan Skills
 
+## Business plan deliverables
+
+Every new or revised business plan includes three deliverables, even when the request simply says “write a business plan”. Produce the **Business Plan** (editable DOCX and a PDF reading copy by default), **Presentation** (editable PPTX) and **Financial Model** (one editable, formula-driven, multi-sheet XLSX). A request for Word or PDF sets the plan format. Keep the other two outputs. Scale the depth to the audience, including short and internal plans. A task expressly confined to one component, review or question stays within that scope.
+
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs.
+
 Business Plan Skills is a set of 137 skills that help Claude Code or Codex write, test and release business plans. It covers bankable plans for lenders, investor-grade plans, standalone marketing plans, pitch decks, and the strategy, finance and policy documents around them.
 
 It is for founders, consultants, boards, lenders and investors, mainly in East and Central Africa. Use it when a plan must keep assumptions apart from evidence, tie its narrative to its model, and claim no more than the evidence reviewed.
@@ -493,7 +499,7 @@ Three decisions wait on the maintainer:
 
 ### Date-triggered gates
 
-`tools/evidence-register/refresh_evidence_register.py --check` fails when a register row's `recheck_due` date is earlier than today. It already exits 1, and it fails on more rows on the dates below.
+`tools/evidence-register/refresh_evidence_register.py --check` fails when a register row's `recheck_due` date is earlier than today. The table below records the October baseline. The [26 December recheck](docs/source-registers/country-market-data.md) supersedes the overdue counts for eight rows. Those entries support only the narrowed claims recorded there.
 
 The script has no `--as-of` option. The counts were produced by calling its `validate()` function with each future date as `today`, which is the logic the command runs. A row is renewed by reading the issuer page and recording what it shows. Retrieving a URL renews nothing.
 
@@ -509,7 +515,7 @@ The script has no `--as-of` option. The counts were produced by calling its `val
 
 The six rows renewed on 31 October 2026 are `TZ-NBS-STATISTICAL-ABSTRACT`, `UG-URA-TAX-GUIDANCE`, `UG-URSB-BUSINESS-REGISTRATION`, `UG-NEMA-REGULATIONS`, `UG-UCC-LICENSING` and `GLOBAL-WORLD-BANK-DATA`.
 
-The planned re-audit is 30 November 2026, the day the Bank of Uganda policy-rate row falls due. No other check in the repository reads the date (searched `scripts/`, `tools/`, `tests/` and `.github/`). `tools/scrape_metrics.py` only stamps its output.
+The eight source checks completed on 26 December 2026 are due again on 25 January 2027 or on change. No other check in the repository reads the date (searched `scripts/`, `tools/`, `tests/` and `.github/`). `tools/scrape_metrics.py` only stamps its output.
 
 ## Cited sources
 

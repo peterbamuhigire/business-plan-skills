@@ -14,6 +14,37 @@ metadata:
 
 Use the [strategy specialist guide](references/strategy-specialists.md) to select contributors by decision and agree the evidence each should return.
 
+## Required business plan package
+
+Every new or revised business plan includes three deliverables, even when the request simply says “write a business plan”. Produce the **Business Plan** (editable DOCX and a PDF reading copy by default), **Presentation** (editable PPTX) and **Financial Model** (one editable, formula-driven, multi-sheet XLSX). A request for Word or PDF sets the plan format. Keep the other two outputs. Scale the depth to the audience, including short and internal plans. A task expressly confined to one component, review or question stays within that scope.
+
+Use `10-financial-projections`, `pitch-deck`, `meta-presentation-design` and `00-plan-assembly`. Apply the document, design and spreadsheet handoffs. Build in this order.
+
+1. **Financial Model.** Make one workbook the source of all calculable tables. Put clearly labelled editable starting cash, borrowing, rate, term, grace, price, volume targets and cost drivers on a starting sheet. Preserve baseline values, currency, units, dates, input sources and scenario choices. Link the dashboard, funding gap, uses, sales, costs, debt schedule, working capital, projected profit, cash flow, balance sheet, break-even and downside tests. Handle a zero loan. Distinguish retained reserves from spendable cash. See the projections skill for checks.
+2. **Business Plan.** Write the decision, customers, evidence, operations, implementation, finances, risks and funding or resource request for the intended reader. Use the approved model period and assumptions. Render and inspect the reading copy.
+3. **Presentation.** Create an actual PowerPoint with audience-specific conclusions, editable tables or charts, speaker notes and an explicit decision. Explain the offer, demand evidence, route to customers, operating capacity, economics, funding, downside and next steps. A script or a slide PDF alone is insufficient.
+
+On every issue, reconcile the ask, equity, sales targets, costs, cash, debt and downside across all three. Identify snapshots and record the shared version and scenario. Rebuild affected outputs after edits. Open the files, inspect rendered pages and slides, change key inputs in a workbook copy and check downstream changes. Restore the base case. Keep missing evidence visible and deliver useful drafts with named gaps.
+
+Record paths in `deliverables.business_plan` (DOCX or PDF), `deliverables.presentation` (PPTX) and `deliverables.financial_model` (XLSX). Use the delivered workbook as the spreadsheet handoff input. Run `python -X utf8 tools/release-gate/validate_release_bundle.py <bundle.json> --check-deliverables` before calling even an internal package complete. A missing file blocks completion. A valid blocked record still prohibits release.
+
+## Produce the front cover
+
+Every new or revised business plan starts with a finished, business-specific front cover. Generate and retain its reusable cover prompt with the artwork in the project. Reuse an approved supplied cover and its prompt on revision, updating them when the brief changes. The cover belongs to the written plan. Keep the presentation and financial model as the other two outputs.
+
+1. Confirm the exact title, subtitle, author credit, intended audience, page size, format and rights to supplied materials. Use only authorised names and contact details. Keep private contact information out of external image requests. Do not imply another customer’s identity, approval or ownership.
+2. Save a copy-ready text prompt in Covers. Specify the exact lettering and line breaks, an activity or product specific to this business, local setting, framing, focal point, light, palette, clear space for type, trim margins and exclusions. Describe what is actually funded. Avoid fabricated premises, customers, certification marks and unsupported scale. If finished artwork is supplied without a prompt, record a reusable brief for it and identify its origin accurately.
+3. Preserve source artwork and the prompt. Use the supplied cover when approved. Otherwise create an original illustration or commission it through the available authorised workflow. Set accurate typography locally if generated lettering fails. Include the cover as the first page of every issued plan format. Preserve aspect ratio, legibility, alternative text or accessible title, linked contents, body folios and bookmarks. Start running headers with the body.
+4. Inspect the final export at full page and thumbnail size. Check title and byline character by character against the brief. Check cropped edges, embedded fonts, duplicate titles, blank leaves, contrast, page references and consistency with the deck. Verify the delivered file opens with the right artwork. Record the prompt path, artwork path and first-page review under `cover` in the release record. If something is missing, keep the edition internal and continue other work. Never report a prompt as a finished cover.
+
+## Test the three opening views together
+
+Introduce the business to a new financier on slide one using the approved cover photo, offer, customer, location and request. Present before handing over the plan and spreadsheet. Put the authorised byline on the plan and contact details on its inside page, then check bookmarks, folios and the credit line against the final export. Open the financial model on a matching overview with live funding, cash and debt measures and direct links to the editable inputs. Proofread the three files and their rendered views, including the speaker notes, worksheet labels and citations. Remove repetitive pitch language and replace unsupported claims with the evidence needed.
+
+## Use the model to make the recommendation
+
+Report each material experiment in the written plan. State the base, the changed input, what stays fixed, the period, the result in money and operating units, the threshold crossed and the resulting action. Include a favourable result and its constraints where supported. Name the accountable role and the evidence needed to proceed, revise or stop. Distinguish simulated findings from observed demand. Carry the most decision-changing result into the executive summary and the pitch. Record the workbook case and cells so a reviewer can reproduce it. A list of tests in a separate audit file cannot substitute for the commercial conclusion.
+
 ## Use When
 
 - Governing a full bank, DFI, investor, grant, owner-board, feasibility, or strategic-partner business-plan engagement.
@@ -79,6 +110,7 @@ Use the [strategy specialist guide](references/strategy-specialists.md) to selec
 
 | Output artefact | Consumer | Acceptance condition |
 |---|---|---|
+| Business Plan, Presentation and Financial Model | Owner and intended reader | Written plan, editable PPTX and recalculating XLSX opened, checked and reconciled to the same case |
 | Stage register and dependency map | Section owners and engagement lead | Every required stage has owner, status, evidence, blocker, and restart condition. |
 | Cross-engine handoff register | Finance, research, design, document, spreadsheet, and security reviewers | Applicability, input version, output evidence, acceptance result, caveat, and receiver are explicit. |
 | Release-evidence bundle | Release reviewer and `00-plan-assembly` | Schema validation passes and the release decision follows blocker precedence. |

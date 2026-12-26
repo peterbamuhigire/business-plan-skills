@@ -3,6 +3,16 @@
   "artefact": "REPLACE",
   "audience": "REPLACE",
   "release_state": "blocked",
+  "cover": {
+    "prompt": "Covers/cover-prompt.txt",
+    "artwork": "Covers/cover.png",
+    "first_page_reviewed": false
+  },
+  "deliverables": {
+    "business_plan": "REPLACE.docx",
+    "presentation": "REPLACE.pptx",
+    "financial_model": "REPLACE.xlsx"
+  },
   "release_authority": {
     "required": true,
     "state": "not-assessed",
@@ -22,7 +32,7 @@
   "handoffs": {
     "research": {"applicable": true, "input_versions": ["REPLACE"], "requested_decision": "REPLACE", "state": "not-assessed", "receiver": "Research reviewer", "evidence": [], "caveats": []},
     "finance": {"applicable": true, "input_versions": ["REPLACE"], "requested_decision": "REPLACE", "state": "not-assessed", "receiver": "Finance reviewer", "evidence": [], "caveats": []},
-    "spreadsheet": {"applicable": false, "reason": "REPLACE", "input_versions": [], "requested_decision": "REPLACE", "state": "not-applicable", "receiver": "Spreadsheet reviewer", "evidence": [], "caveats": []},
+    "spreadsheet": {"applicable": true, "input_versions": ["REPLACE.xlsx"], "requested_decision": "Reconcile and recalculate the delivered model", "state": "not-assessed", "receiver": "Spreadsheet reviewer", "evidence": [], "caveats": []},
     "design": {"applicable": true, "input_versions": ["REPLACE"], "requested_decision": "REPLACE", "state": "not-assessed", "receiver": "Design reviewer", "evidence": [], "caveats": []},
     "document": {"applicable": true, "input_versions": ["REPLACE"], "requested_decision": "REPLACE", "state": "not-assessed", "receiver": "Document reviewer", "evidence": [], "caveats": []},
     "security": {"applicable": false, "reason": "REPLACE", "input_versions": [], "requested_decision": "REPLACE", "state": "not-applicable", "receiver": "Security reviewer", "evidence": [], "caveats": []}
